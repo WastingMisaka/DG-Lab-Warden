@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.WastingMisaka"
-version = "1.0.3"
+version = "1.0.4"
 
 repositories {
     mavenCentral()
@@ -26,7 +26,7 @@ tasks {
 
     patchPluginXml {
         sinceBuild.set("232")
-        untilBuild.set("242.*")
+        untilBuild.set("")
     }
 
     signPlugin {
